@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Operação matemáticas</title>
+            <link rel="stylesheet" href="styles.css">
+            <meta lang="pt-br">
+            <meta charset="utf-8">
+    </head>
+    <body>
+        <div class="form-inteiro">
+            <div class="campos">
+                <input type= "number" id="input-esquerdo">
+                <select id="operacao">
+                    <option value="soma">+</option>
+                    <option value="subtracao">-</option>
+                    <option value="multiplicacao">x</option>
+                    <option value="divisao">/</option>
+                </select>
+                <input id="input-direito">
+
+            </div>
+            <div class="botao">
+                <button onclick="calcular()">Calcular</button>
+
+            </div>
+        </div>
+        <div class="resultados">
+            <p>Resultado: <span id="resultado">0</span></p>
+            <p>Maior número: <span id="maior">0</span></p>
+            <p>Menor número: <span id="menor">0</span></p>
+        </div>
+        
+        <script src="script.js"></script>
+
+    </body>
+</html>
